@@ -3,30 +3,173 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidad - [Nombre de la App de Fichaje]</title>
+  <title>Política de Privacidad - Fichaje App</title>
   <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #1f2937;
+    :root {
+      --primary: #2563eb;
+      --text: #1f2937;
+      --heading: #111827;
+      --bg-subtle: #f9fafb;
+      --border: #e5e7eb;
     }
-    h1, h2 { color: #111827; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background-color: #ffffff;
+    }
+    h1 {
+      color: var(--heading);
+      font-size: 2.25rem;
+      margin-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+    h2 {
+      color: var(--heading);
+      font-size: 1.35rem;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+    }
+    h3 {
+      color: var(--heading);
+      font-size: 1.1rem;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+    p, li {
+      font-size: 1rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    blockquote {
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--primary);
+      margin: 1.5rem 0;
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.95rem;
+    }
+    strong {
+      color: var(--heading);
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .date {
+      color: #6b7280;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
   </style>
 </head>
 <body>
-  <h1>Política de Privacidad</h1>
-  <p><strong>Última actualización:</strong> 3 de diciembre de 2026</p>
 
-  <h2>1. Responsable del tratamiento</h2>
-  <p>Responsable: [Nombre o razón social], con domicilio en [Ciudad/Dirección] y correo de contacto: [correo@ejemplo.com].</p>
+  <h1>Política de Privacidad de Fichaje App</h1>
+  <p class="date"><strong>Última actualización:</strong> 3 de diciembre de 2026</p>
 
-  <h2>2. Datos recopilados y finalidad</h2>
-  <p>La aplicación <strong>[Nombre de la App]</strong> trata los datos estrictamente necesarios para el registro de jornada laboral y control horario (identificador de usuario, marcas de entrada/salida y, si aplica, ubicación o dispositivo autorizado).</p>
+  <blockquote>
+    <strong>Aviso sobre la titularidad del tratamiento:</strong> Fichaje App es una plataforma para el control horario y gestión laboral. La empresa u organización que proporciona el acceso al trabajador es la responsable del tratamiento de sus datos laborales. Este documento describe el funcionamiento de la aplicación móvil y sus condiciones técnicas generales.
+  </blockquote>
 
-  <h2>3. Conservación y derechos</h2>
-  <p>Los datos se conservan durante los plazos legalmente exigidos y puedes ejercer tus derechos de acceso, rectificación, supresión, limitación y oposición escribiendo a [correo@ejemplo.com].</p>
+  <h2>1. Quién es responsable del tratamiento</h2>
+  <p>Fichaje App es una aplicación diseñada para registrar jornadas laborales, consultar calendarios y gestionar solicitudes relacionadas con la jornada de trabajo.</p>
+  <p>La organización que proporciona una cuenta al trabajador y decide la finalidad del tratamiento de sus datos es la <strong>Responsable del Tratamiento</strong>:</p>
+  <ul>
+    <li><strong>Empresa u organización responsable:</strong> [NOMBRE LEGAL DE LA EMPRESA]</li>
+    <li><strong>NIF/CIF:</strong> [NIF/CIF]</li>
+    <li><strong>Domicilio:</strong> [DIRECCIÓN POSTAL COMPLETA]</li>
+    <li><strong>Contacto de protección de datos:</strong> [CORREO ELECTRÓNICO DE LA EMPRESA]</li>
+    <li><strong>Delegado/a de Protección de Datos (DPD):</strong> [CONTACTO O "NO DESIGNADO"]</li>
+  </ul>
+  <p>El proveedor y desarrollador técnico de la plataforma actúa como <strong>Encargado del Tratamiento</strong> para la prestación del soporte y mantenimiento de la app móvil y sus servidores asociados.</p>
+
+  <h2>2. A quién se aplica</h2>
+  <p>Esta política describe el tratamiento de datos personales al utilizar la aplicación móvil Fichaje App. El tratamiento concreto depende de las funciones activadas por cada organización y de los permisos concedidos en el dispositivo del usuario.</p>
+  <p>Los avisos de privacidad y normativas internas de la empresa empleadora complementan el presente documento.</p>
+
+  <h2>3. Datos que se pueden tratar</h2>
+
+  <h3>Datos de cuenta y organización</h3>
+  <ul>
+    <li>Nombre, correo electrónico, identificador de usuario y credenciales de acceso.</li>
+    <li>Rol dentro del sistema, centro de trabajo, zona horaria y jornada laboral asignada.</li>
+    <li>Token de sesión activo, almacenado mediante los mecanismos de almacenamiento seguro del sistema operativo (iOS / Android).</li>
+  </ul>
+
+  <h3>Datos de fichaje y registro horario</h3>
+  <ul>
+    <li>Tipo de evento (inicio, pausa, fin de pausa, finalización de jornada).</li>
+    <li>Fecha, hora exacta, zona horaria, modalidad de trabajo y método de registro (app, código QR o corrección manual).</li>
+    <li>Coordenadas de ubicación GPS y precisión, <strong>únicamente</strong> cuando la función de fichaje requiera geolocalización y el usuario otorgue explícitamente el permiso en su dispositivo. No se accede a la ubicación en segundo plano.</li>
+  </ul>
+
+  <h3>Solicitudes y gestión de ausencias</h3>
+  <ul>
+    <li>Peticiones de vacaciones, rectificaciones o ausencias: fechas, motivos indicados por el usuario, estado de la solicitud y observaciones de los responsables.</li>
+  </ul>
+
+  <h3>Notificaciones push</h3>
+  <ul>
+    <li>Token de notificación (Expo Push Token), plataforma (iOS/Android) y vinculación con la cuenta de usuario para enviar avisos sobre la resolución de solicitudes.</li>
+  </ul>
+
+  <h3>Uso de la cámara y códigos QR</h3>
+  <ul>
+    <li>Uso puntual de la cámara para la lectura de códigos QR en el fichaje presencial. La aplicación no captura, almacena ni transmite imágenes o vídeos.</li>
+  </ul>
+
+  <h2>4. Datos guardados en el dispositivo y modo sin conexión</h2>
+  <p>Para garantizar el fichaje sin cobertura, la aplicación almacena localmente en el dispositivo una cola de registros pendientes de sincronización, preferencias de usuario y caché de datos básicos.</p>
+  <p>Las marcas pendientes no se eliminan al cerrar sesión para evitar pérdida de información. El usuario debe conectarse a internet para completar la sincronización con el servidor central antes de desinstalar la aplicación o borrar sus datos de almacenamiento.</p>
+
+  <h2>5. Finalidades y bases del tratamiento</h2>
+  <p>Los datos procesados en la aplicación se tratan conforme a las siguientes finalidades y bases jurídicas administradas por la empresa empleadora:</p>
+  <ul>
+    <li>Gestión de la relación laboral y cumplimiento de la obligación legal de registro de jornada (Art. 20.bis / Art. 34.9 del Estatuto de los Trabajadores).</li>
+    <li>Autenticación y seguridad de acceso a la cuenta de usuario.</li>
+    <li>Tramitación de solicitudes de ausencia, vacaciones y correcciones horarias.</li>
+    <li>Envío de notificaciones operativas push autorizadas por el usuario.</li>
+  </ul>
+
+  <h2>6. Destinatarios de los datos</h2>
+  <p>Los datos personales procesados a través de Fichaje App únicamente serán accesibles por:</p>
+  <ul>
+    <li>El personal autorizado de la empresa o entidad empleadora del usuario.</li>
+    <li>El proveedor de servicios de infraestructura del servidor de la aplicación.</li>
+    <li>Servicios de entrega de notificaciones push de Apple (APNs) y Google (FCM) mediante la infraestructura de Expo.</li>
+    <li>Organismos públicos e Inspección de Trabajo en cumplimiento de obligaciones legales.</li>
+  </ul>
+
+  <h2>7. Transferencias internacionales</h2>
+  <p>La entrega de notificaciones push o la utilización de proveedores de infraestructura en la nube puede requerir el procesamiento técnico de datos fuera del Espacio Económico Europeo. En tales casos, se aplican las garantías legales adecuadas (como Cláusulas Contractuales Tipo aprobadas por la Comisión Europea o decisiones de adecuación).</p>
+
+  <h2>8. Conservación de datos</h2>
+  <p>Los registros horarios y justificantes laborales se conservarán durante el plazo legal de <strong>4 años</strong> exigido por la normativa laboral aplicable (Art. 34.9 del Estatuto de los Trabajadores en España), o durante el periodo necesario estipulado por la empresa responsable para la atención de responsabilidades legales.</p>
+
+  <h2>9. Seguridad</h2>
+  <p>Se aplican medidas de seguridad técnicas y organizativas para garantizar la confidencialidad de la información. Todas las comunicaciones entre la aplicación móvil y las API del servidor de producción se realizan mediante conexiones cifradas HTTPS (TLS/SSL).</p>
+
+  <h2>10. Derechos de los usuarios</h2>
+  <p>El usuario puede ejercitar en cualquier momento sus derechos de acceso, rectificación, supresión, limitación del tratamiento, oposición y portabilidad dirigiéndose por escrito a la dirección de correo proporcionada por su empresa o al responsable de protección de datos de su organización.</p>
+  <p>Si considera que sus derechos no han sido debidamente atendidos, tiene derecho a presentar una reclamación ante la <a href="https://www.aepd.es/" target="_blank" rel="noopener">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+
+  <h2>11. Cambios en esta política</h2>
+  <p>Esta política de privacidad podrá actualizarse periódicamente para reflejar modificaciones funcionales en la aplicación o cambios legislativos. La versión vigente estará siempre accesible a través de la dirección URL oficial facilitada en la ficha de la aplicación.</p>
+
+  <h2>12. Contacto</h2>
+  <p>Para consultas sobre el tratamiento de sus datos personales o sobre el uso de su cuenta laboral, diríjase al departamento de Recursos Humanos o de Protección de Datos de su empresa empleadora.</p>
+
 </body>
 </html>
